@@ -6,15 +6,16 @@ indices:
       - "/**"
 
     target: /query-index.json
-**   properties:
+
+    properties:
       path:
-      **select: head meta[property="og:url"]
+        select: head meta[property="og:url"]
 
       title:
-        select**title
+        select: title
 
       description:
-       **elect: meta[name="description"]
+        select: meta[name="description"]
 
-**    image:
+      image:
         select: meta[property="og:image"]
