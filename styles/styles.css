@@ -340,3 +340,7 @@ main .section.light-grey {
   background-size: contain;
   vertical-align: middle;
 }
+
+a[href="#"]::before {
+  content: "🛒 ";
+}
