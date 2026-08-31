@@ -1,0 +1,31 @@
+.banner {
+    background: blue;
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.banner h1,
+.banner h2,
+.banner h3,
+.banner p {
+    color: white;
+}
+
+.banner picture img {
+    max-width: 300px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.banner a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: white;
+    color: blue;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
