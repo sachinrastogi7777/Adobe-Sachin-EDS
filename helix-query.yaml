@@ -1,0 +1,20 @@
+version: 1
+
+indices:
+  pages:
+    include:
+      - "/**"
+
+    target: /query-index.json
+**   properties:
+      path:
+      **select: head meta[property="og:url"]
+
+      title:
+        select**title
+
+      description:
+       **elect: meta[name="description"]
+
+**    image:
+        select: meta[property="og:image"]
