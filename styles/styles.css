@@ -344,3 +344,7 @@ main .section.light-grey {
 a[href="#"]::before {
   content: "🛒 ";
 }
+
+main a::before {
+  content: "🛒 ";
+}
