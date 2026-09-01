@@ -1,18 +1,19 @@
 version: 1
-
+ 
 indices:
-  pages:
+  site:
     include:
-      - "/**"
-
+      - '/**'
     target: /query-index.json
-
     properties:
-      path:
-        selectFirst: meta[property="og:url"]
       title:
-        selectFirst: title
+        select: head > meta[property="og:title"]
+        value: attribute(el, 'content')
+ 
       description:
-        selectFirst: meta[name="description"]
+        select: head > meta[name="description"]
+        value: attribute(el, 'content')
+ 
       image:
-        selectFirst: meta[property="og:image"]
+        select: head > meta[property="og:image"]
+        value: attribute(el, 'content')
