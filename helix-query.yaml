@@ -9,13 +9,10 @@ indices:
 
     properties:
       path:
-        select: head meta[property="og:url"]
-
+        selectFirst: meta[property="og:url"]
       title:
-        select: title
-
+        selectFirst: title
       description:
-        select: meta[name="description"]
-
+        selectFirst: meta[name="description"]
       image:
-        select: meta[property="og:image"]
+        selectFirst: meta[property="og:image"]
